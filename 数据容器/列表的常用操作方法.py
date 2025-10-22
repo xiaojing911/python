@@ -1,4 +1,4 @@
-# #查找元素在列表内的下班索引
+# #查找元素在列表内的下标索引
 # name = ["huawei", "xiaomi", "apple"]
 # index = name.index("huawei")
 # print(index)
