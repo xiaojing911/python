@@ -1,4 +1,4 @@
-user_srt = ("itheima itcast boxuegu")
+user_srt = "itheima itcast boxuegu"
 conet_user_str = user_srt.count("it")
 new_user_srt = user_srt.replace(" ", "|")
 new_user_srt_list = new_user_srt.split("|")
