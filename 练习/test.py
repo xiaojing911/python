@@ -1,3 +1,3 @@
-my_set = {9.2, 2.3, 3.1, 4}
-element = my_set.pop()
-print(element)
+my_set = {"huawei", "xiaomi", "apple", "oppo", "huawei", "xiaomi", "apple", "oppo"}
+for element in my_set:
+    print(element)
