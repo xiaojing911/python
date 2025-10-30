@@ -8,4 +8,4 @@ def sb(h, w):
     xiaomi = h + w
     return xiaomi
 a = sb(1, 2)
-print()
+print(a)
