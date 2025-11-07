@@ -2,7 +2,8 @@ def print_file_info(file_name):
     f = None
     try:
         f = open(file_name, "r", encoding="UTF-8")
-        print(f.read())
+        read = f.read()
+        print(read)
     except Exception as e:
         print(e)
     finally:
